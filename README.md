@@ -16,5 +16,5 @@ Previously, I led Java and Kotlin development on [Alfa-Bank's brokerage platform
 - **Observability**: ELK (Elasticsearch, Logstash, Kibana), Prometheus, Grafana, Sentry
 - **Testing and code quality**: JUnit 5, Mockito, Testcontainers, Cucumber, pytest, JMeter, SonarQube
 
-🤝 I'm open to roles that offer **relocation to Southeast Asia** and to collaborating on backend or software quality projects.  
-💬 Ask me about **Java-to-Go migrations, Spring Boot or OpenAPI**.
+🤝 I'm open to roles that offer **relocation to Southeast Asia** and to collaborating on backend projects  
+💬 Ask me about **Java-to-Go migrations, Spring Boot or OpenAPI**
