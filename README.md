@@ -17,4 +17,5 @@ Previously, I led Java and Kotlin development on [Alfa-Bank’s brokerage platfo
 - **Testing and code quality**: JUnit 5, Mockito, Testcontainers, Cucumber, pytest, JMeter, SonarQube
 
 🤝 I’m interested in roles that offer relocation support to Southeast Asia. I’m also open to collaborating on backend projects
+
 💬 Ask me about **Java-to-Go migrations, Spring Boot, or OpenAPI**
