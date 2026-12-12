@@ -10,6 +10,7 @@ Previously, I led Java and Kotlin development on [Alfa-Bank’s brokerage platfo
 - **Languages**: Java, Go, Kotlin, Python
 - **JVM**: Spring Boot, Spring MVC, Spring Cloud OpenFeign, Spring Data JPA, Spring Security, Hibernate, MapStruct, Apache Camel
 - **Go**: pgx, golang-migrate, franz-go, go-redis, kin-openapi, zerolog
+- **Python**: Flask, Django, Jinja2, NumPy, pandas, SciPy, Pillow, Matplotlib
 - **APIs and messaging**: REST, OpenAPI, Apache Kafka, IBM MQ, FIX
 - **Databases, caching and search**: PostgreSQL, Oracle Database (PL/SQL), MongoDB, Microsoft SQL Server, Couchbase, Tarantool, Redis, Valkey, Elasticsearch, Apache Lucene
 - **Cloud and delivery**: AWS (RDS, DynamoDB, CloudFormation), Yandex Cloud, S3-compatible storage, Docker, Kubernetes, Helm, Istio, GitLab CI/CD, Jenkins, Gradle, Ansible
