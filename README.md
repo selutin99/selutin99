@@ -4,7 +4,7 @@
 
 Previously, I led Java and Kotlin development on [Alfa-Bank's brokerage platform](https://alfabank.ru/corporate/investments/), working on FIX integrations and search across more than 500,000 financial instruments
 
-🎓 I hold a PhD in systems analysis and research software quality at the [Saratov Research Center](https://iptmuran.ru/personality/%D1%81%D0%B5%D0%BB%D1%8E%D1%82%D0%B8%D0%BD-%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80-%D0%B4%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87/).
+🎓 I hold a PhD in systems analysis and research software quality at the [Saratov Research Center](https://iptmuran.ru/personality/%D1%81%D0%B5%D0%BB%D1%8E%D1%82%D0%B8%D0%BD-%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80-%D0%B4%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87/)
 
 ### Tech stack
 - **Languages**: Java, Go, Kotlin, Python
